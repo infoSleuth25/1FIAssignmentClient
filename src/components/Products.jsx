@@ -10,7 +10,7 @@ const Products = () => {
   useEffect(() => {
     const getProducts = async () => {
       try {
-        const res = await axios.get("http://localhost:3000/api/products/allProducts", {
+        const res = await axios.get("https://onefiassignmentserver.onrender.com/api/products/allProducts", {
           withCredentials: true,
         });
         setProducts(res.data.products || []);
